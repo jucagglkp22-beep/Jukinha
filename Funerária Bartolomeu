@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funerária Bartolomeu - Seu corpinho ainda vai ser meu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'gold': '#fbbf24',
+                        'gold-dark': '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-black text-white font-sans">
+    <!-- Header -->
+    <header class="bg-black border-b-2 border-yellow-600 shadow-2xl">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-center md:text-left mb-4 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold text-yellow-500 tracking-wider">
+                        FUNERÁRIA BARTOLOMEU
+                    </h1>
+                    <p class="text-yellow-400 italic text-lg mt-2">
+                        "Seu corpinho ainda vai ser meu..."
+                    </p>
+                </div>
+                <div class="text-center">
+                    <p class="text-yellow-400 font-semibold">Contato:</p>
+                    <p class="text-white text-lg">(13) 98158-3977</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-96 md:h-screen bg-gradient-to-b from-black to-gray-900 overflow-hidden">
+        <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+        <div class="relative container mx-auto px-6 h-full flex items-center">
+            <div class="max-w-3xl">
+                <h2 class="text-5xl md:text-7xl font-bold text-yellow-500 mb-6 leading-tight">
+                    Dignidade <br>
+                    <span class="text-white">em cada despedida</span>
+                </h2>
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    Há mais de duas décadas oferecendo serviços funerários com respeito, 
+                    profissionalismo e o toque humano que suas famílias merecem.
+                </p>
+                <button class="bg-yellow-600 hover:bg-yellow-500 text-black font-bold py-4 px-8 text-xl rounded-lg transition duration-300 transform hover:scale-105 shadow-lg">
+                    Solicite um Orçamento
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/1a1a1a/FFFFFF?text=Fundadores" alt="Fundadores" class="rounded-lg shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-4xl font-bold text-yellow-500 mb-6">Nossa História</h3>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        Fundada em 2003 por João Vítor e Vinicius Franche, a Funerária Bartolomeu 
+                        nasceu com o compromisso de oferecer serviços funerários com a mais alta 
+                        qualidade, respeito e dignidade.
+                    </p>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        Ao longo dos anos, nos tornamos referência na região, inovando com 
+                        serviços personalizados e atendimento humanizado, sempre mantendo 
+                        nossa missão: honrar a memória de seus entes queridos com perfeição.
+                    </p>
+                    <div class="bg-yellow-600 p-6 rounded-lg">
+                        <h4 class="text-xl font-bold text-black mb-2">Fundadores:</h4>
+                        <p class="text-black font-semibold">João Vítor & Vinicius Franche</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-yellow-500 mb-4">Nossos Serviços</h3>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Oferecemos uma gama completa de serviços funerários para atender às suas 
+                    necessidades com o máximo de respeito e profissionalismo.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-coffin-cross text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Velórios dignos e respeitosos</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-car text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Transporte fúnebre com veículos luxo</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-file-alt text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Documentação e burocracia completa</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-couch text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Caixões de alta qualidade</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-users text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Choradores profissionais</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-headset text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Assessoria 24 horas</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-bell text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Plantão de emergência</p>
+                </div>
+                <div class="bg-gray-900 p-6 rounded-lg border border-yellow-600 hover:border-yellow-500 transition duration-300 text-center">
+                    <div class="w-12 h-12 bg-yellow-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-gavel text-black"></i>
+                    </div>
+                    <p class="text-gray-300">Cerimônias personalizadas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-yellow-500 mb-4">Nossos Planos</h3>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">
+                    Escolha o plano que melhor atende às suas necessidades e honre a memória 
+                    de seus entes queridos com dignidade.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Plano Básico -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border-2 border-gray-600 hover:border-yellow-600 transition-all duration-300 hover:shadow-2xl">
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-yellow-500 mb-2">Plano Básico</h4>
+                        <p class="text-gray-400 mb-4">Caixão Comum</p>
+                        
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-white">R$ 2.999</span>
+                            <span class="text-gray-400">/único</span>
+                        </div>
+
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Caixão em madeira maciça
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Velório por 24 horas
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Transporte local
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Assessoria funerária básica
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Documentação necessária
+                            </li>
+                        </ul>
+
+                        <button class="w-full bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            Escolher Plano
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plano Premium -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border-2 border-yellow-500 transform hover:scale-105 transition-all duration-300 hover:shadow-2xl relative">
+                    <div class="absolute top-0 right-0 bg-yellow-500 text-black font-bold py-1 px-4 text-sm">
+                        MAIS POPULAR
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-yellow-500 mb-2">Plano Premium</h4>
+                        <p class="text-gray-400 mb-4">Caixão Premium</p>
+                        
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-white">R$ 5.499</span>
+                            <span class="text-gray-400">/único</span>
+                        </div>
+
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Caixão em mogno com acabamento dourado
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Velório por 48 horas
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Transporte com carro fúnebre luxo
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Assessoria completa
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Documentação e burocracia
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Flores decorativas
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Livro de condolências
+                            </li>
+                        </ul>
+
+                        <button class="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            Escolher Plano
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Plano Supremo -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border-2 border-gray-600 hover:border-yellow-600 transition-all duration-300 hover:shadow-2xl">
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-yellow-500 mb-2">Plano Supremo</h4>
+                        <p class="text-gray-400 mb-4">Premium + Velório + Choradores</p>
+                        
+                        <div class="mb-6">
+                            <span class="text-4xl font-bold text-white">R$ 8.999</span>
+                            <span class="text-gray-400">/único</span>
+                        </div>
+
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Caixão em mogno com detalhes em ouro 18k
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Velório por 72 horas com buffet premium
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Carro fúnebre com motorista de luvas brancas
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Assessoria VIP
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Documentação e burocracia
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Arranjos florais exclusivos
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Livro de condolências personalizado
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                4 choradores profissionais
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Música ao vivo durante o velório
+                            </li>
+                            <li class="flex items-center text-gray-300">
+                                <i class="fas fa-check text-yellow-500 mr-3"></i>
+                                Fotografia memorial
+                            </li>
+                        </ul>
+
+                        <button class="w-full bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            Escolher Plano
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-yellow-500 mb-4">O que dizem nossos clientes</h3>
+                <p class="text-xl text-gray-400">
+                    A satisfação de nossos clientes é nosso maior orgulho
+                </p>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="bg-gray-900 p-8 rounded-xl border border-yellow-600">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-seedling text-black text-2xl"></i>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <p class="text-xl text-gray-300 italic leading-relaxed">
+                                "A Funerária Bartolomeu tratou meu pai com o maior respeito e dignidade. O plano premium superou todas as expectativas."
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <p class="text-yellow-400 font-bold text-lg">
+                                Maria Silva
+                            </p>
+                            <p class="text-gray-400">Cliente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-black rounded-2xl overflow-hidden shadow-2xl border border-yellow-600">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    <div class="p-8 md:p-12 bg-gray-800">
+                        <h3 class="text-3xl font-bold text-yellow-500 mb-6">Entre em Contato</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <h4 class="text-yellow-400 font-semibold text-lg mb-2">Telefone</h4>
+                                <p class="text-white text-xl">(13) 98158-3977</p>
+                            </div>
+                            <div>
+                                <h4 class="text-yellow-400 font-semibold text-lg mb-2">Endereço</h4>
+                                <p class="text-white">Av. Rui Barbosa, 264 - Centro<br>Itanhaém - SP, 11740-000</p>
+                            </div>
+                            <div>
+                                <h4 class="text-yellow-400 font-semibold text-lg mb-2">Horário de Funcionamento</h4>
+                                <p class="text-white">Atendimento 24 horas<br>Plantão de emergência disponível</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-8 md:p-12">
+                        <form class="space-y-6">
+                            <div>
+                                <label class="block text-yellow-400 font-semibold mb-2">Nome</label>
+                                <input type="text" class="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg focus:border-yellow-500 focus:outline-none text-white" placeholder="Seu nome">
+                            </div>
+                            <div>
+                                <label class="block text-yellow-400 font-semibold mb-2">Telefone</label>
+                                <input type="tel" class="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg focus:border-yellow-500 focus:outline-none text-white" placeholder="(13) 99999-9999">
+                            </div>
+                            <div>
+                                <label class="block text-yellow-400 font-semibold mb-2">Mensagem</label>
+                                <textarea rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-600 rounded-lg focus:border-yellow-500 focus:outline-none text-white resize-none" placeholder="Sua mensagem..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-yellow-600 hover:bg-yellow-500 text-black font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t-2 border-yellow-600 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-2xl font-bold text-yellow-500 mb-4">Funerária Bartolomeu</h4>
+                    <p class="text-gray-400 mb-4">
+                        "Seu corpinho ainda vai ser meu..."<br>
+                        Dignidade e respeito em cada despedida.
+                    </p>
+                    <p class="text-yellow-400">
+                        Fundada por João Vítor & Vinicius Franche
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold text-yellow-500 mb-4">Navegação</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-yellow-400 transition duration-300">Início</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition duration-300">Planos</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition duration-300">Serviços</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition duration-300">Depoimentos</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition duration-300">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold text-yellow-500 mb-4">Contato</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>Telefone: (13) 98158-3977</p>
+                        <p>Endereço: Av. Rui Barbosa, 264 - Centro</p>
+                        <p>Itanhaém - SP, 11740-000</p>
+                        <p>Atendimento 24 horas</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500">
+                <p>&copy; 2024 Funerária Bartolomeu. Todos os direitos reservados. Fundada por João Vítor & Vinicius Franche.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple testimonial slider
+        let testimonialIndex = 0;
+        const testimonials = [
+            {
+                text: "A Funerária Bartolomeu tratou meu pai com o maior respeito e dignidade. O plano premium superou todas as expectativas.",
+                name: "Maria Silva",
+                role: "Cliente"
+            },
+            {
+                text: "Os choradores do plano supremo foram verdadeiramente emocionantes. Fez toda diferença na despedida da minha avó.",
+                name: "Carlos Oliveira",
+                role: "Cliente"
+            },
+            {
+                text: "Profissionalismo e atenção aos detalhes impressionantes. Desde o primeiro contato até o último detalhe, tudo foi perfeito.",
+                name: "Ana Paula Costa",
+                role: "Cliente"
+            }
+        ];
+
+        // You can add more interactivity here if needed
+    </script>
+</body>
+</html>
